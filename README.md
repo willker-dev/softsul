@@ -60,8 +60,8 @@ php artisan serve --host=0.0.0.0 --port=8000
 👤 Acesso inicial
 Caso o sistema crie um usuário admin por padrão no seeder, acesse com:
 
-Usuário: admin@admin.com
-Senha: 123456
+Usuário: admin@teste.com
+Senha: willker123
 
 
 ```
