@@ -102,3 +102,7 @@ O app deve mostrar os pedidos cadastrados via API)
 ###👤 Autor
 
 Desenvolvido por Willker para o desafio da Softsul 🚀
+
+```
+```
+### Caso prefira segue link do .rar do projeto = https://drive.google.com/file/d/1HGQ-2hr3ZpP_IPSRHiwXcw5XRWO_ue43/view?usp=sharing
