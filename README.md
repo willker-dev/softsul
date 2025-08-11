@@ -25,5 +25,73 @@ Este sistema permite **gerenciar pedidos** com operações de **listar, adiciona
 ### 1. Clone o projeto
 
 ```bash
-git clone https://github.com/seu-usuario/seu-projeto.git
-cd seu-projeto
+git clone https://github.com/willker-dev/softsul.git
+cd projeto
+```
+### 2. Instale as dependências
+
+```bash
+composer install
+npm install
+cp .env.example .env
+php artisan key:generate
+
+```
+### 3. 📁 Banco de Dados SQLite
+
+```bash
+touch database/database.sqlite
+
+No arquivo .env, configure assim:
+
+DB_CONNECTION=sqlite
+DB_DATABASE=/caminho/completo/para/database/database.sqlite
+
+Rode as migrations:
+php artisan migrate
+
+```
+### 4. 🚀 Subir o servidor Laravel
+
+```bash
+Use este comando para permitir acesso pela rede local (para o app mobile):
+php artisan serve --host=0.0.0.0 --port=8000
+
+```
+### 5. 📱 Frontend React Native (Expo)
+
+```bash
+
+Vá para a pasta do app:
+cd pedidos-app
+
+Instale o Expo CLI:
+npm install -g expo-cli
+
+```
+### 6. 🚀 Rodar o app mobile
+
+```bash
+Suba o app com:
+npm start
+(Escaneie o QR Code com o app Expo Go no celular (Android/iOS)
+
+O app deve mostrar os pedidos cadastrados via API)
+```
+### ✅ Funcionalidades
+
+    ✅ Cadastro de pedidos (cliente, datas, status)
+
+    ✅ Listagem de pedidos com estilo em cards
+
+    ✅ Edição e exclusão de pedidos
+
+    ✅ Dashboard web com gráfico de status por mês
+
+    ✅ Aplicativo mobile com consumo da API Laravel
+
+```
+```
+###👤 Autor
+
+Desenvolvido por Willker para o desafio da Softsul 🚀
