@@ -57,6 +57,13 @@ php artisan migrate
 Use este comando para permitir acesso pela rede local (para o app mobile):
 php artisan serve --host=0.0.0.0 --port=8000
 
+👤 Acesso inicial
+Caso o sistema crie um usuário admin por padrão no seeder, acesse com:
+
+Usuário: admin@admin.com
+Senha: 123456
+
+
 ```
 ### 5. 📱 Frontend React Native (Expo)
 
