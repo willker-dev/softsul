@@ -50,6 +50,9 @@ DB_DATABASE=/caminho/completo/para/database/database.sqlite
 Rode as migrations:
 php artisan migrate
 
+Rodar migrações e seeds:
+php artisan migrate --seed
+
 ```
 ### 4. 🚀 Subir o servidor Laravel
 
